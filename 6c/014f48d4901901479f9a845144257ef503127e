@@ -1,0 +1,21 @@
+docs/open.json
+  s_8d26329e210a03::t_96537e826dea74 2-3,7-8,15-16,24-25,33-34,42-43
+track/open_review.jsonl
+  s_8d26329e210a03::t_11f1a27027433b 11
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.4.54-trip",
+  "base_commit_sha": "6c014f48d4901901479f9a845144257ef503127e",
+  "prompts": {},
+  "sessions": {
+    "s_8d26329e210a03": {
+      "agent_id": {
+        "tool": "chengxiaobang",
+        "id": "s_4d35rkfdywbj",
+        "model": "DeepSeek-V4.1-Flash"
+      },
+      "human_author": "jingyi22 <jingyi22@users.noreply.github.com>"
+    }
+  }
+}
