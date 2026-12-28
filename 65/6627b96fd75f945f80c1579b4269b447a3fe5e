@@ -1,0 +1,21 @@
+docs/open.json
+  s_8d26329e210a03::t_1fb2d3103f7164 2-3,7-8,15-16,25,33-34,43
+track/open_review.jsonl
+  s_8d26329e210a03::t_e21ec75a3b4d0c 25
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.4.57-trip",
+  "base_commit_sha": "656627b96fd75f945f80c1579b4269b447a3fe5e",
+  "prompts": {},
+  "sessions": {
+    "s_8d26329e210a03": {
+      "agent_id": {
+        "tool": "chengxiaobang",
+        "id": "s_4d35rkfdywbj",
+        "model": "MiniMax-M4"
+      },
+      "human_author": "jingyi22 <jingyi22@users.noreply.github.com>"
+    }
+  }
+}
