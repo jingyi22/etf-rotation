@@ -1,19 +1,19 @@
 {
- "trade_date": "2026-12-28",
- "signal_date": "2026-12-25",
+ "trade_date": "2026-12-29",
+ "signal_date": "2026-12-28",
  "mode": "defense",
  "model": "趋势+低波",
  "rule": "新买入高开>2%不追，顺延下一名",
- "reviewed_at": "2026-12-28T09:26:04+08:00",
- "quote_time": "09:26:05",
+ "reviewed_at": "2026-12-29T09:26:03+08:00",
+ "quote_time": "09:26:01",
  "note": "防守模式：开盘不调整",
  "hold": [
   {
    "code": "511010",
    "name": "国债ETF国泰",
    "weight": 0.6,
-   "gap": -0.0001,
-   "open": 140.692,
+   "gap": 0.0,
+   "open": 140.812,
    "rank": null,
    "changed": false
   },
@@ -21,8 +21,8 @@
    "code": "515300",
    "name": "300红利低波ETF嘉实",
    "weight": 0.1333,
-   "gap": 0.0,
-   "open": 1.371,
+   "gap": 0.0007,
+   "open": 1.381,
    "rank": 8,
    "changed": false
   },
@@ -30,8 +30,8 @@
    "code": "515450",
    "name": "红利低波50ETF南方",
    "weight": 0.1333,
-   "gap": 0.0007,
-   "open": 1.534,
+   "gap": 0.0,
+   "open": 1.539,
    "rank": 3,
    "changed": false
   },
@@ -39,8 +39,8 @@
    "code": "515100",
    "name": "红利低波100ETF景顺",
    "weight": 0.1333,
-   "gap": -0.0007,
-   "open": 1.457,
+   "gap": 0.0014,
+   "open": 1.462,
    "rank": 7,
    "changed": false
   }
